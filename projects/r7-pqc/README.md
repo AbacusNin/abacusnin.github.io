@@ -47,6 +47,8 @@ Use a blank engagement for real work. The demo contains fictional examples. Expo
 
 ## Read the operating method
 
+- [Comprehensive fillable runbook](docs/R7_PQC_Comprehensive_Runbook.pdf): research/workflow revision 0.2, 44 pages and 361 fields, with NSA/CISA/NIST procedures and worksheets for AWS, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle. This extends the manual operating method; executable capabilities remain at 0.1.0.
+
 - [Methodology](docs/METHODOLOGY.md): internal operations and repeatable service delivery.
 - [Runbook](docs/RUNBOOK.md): procedures and completion criteria.
 - [Fillable runbook](docs/R7_PQC_Runbook.pdf): interactive engagement worksheets.
