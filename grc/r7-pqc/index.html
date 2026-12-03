@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An evidence-led workbench for cryptographic discovery and post-quantum migration planning.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+  <title>R7 PQC · Cryptographic Discovery Workbench</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./policy.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to workspace</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">R7</span><span>PQC<span class="brand-sub">Cryptographic discovery</span></span></a>
+      <div class="masthead-links"><span class="session-chip">Session only</span><a href="https://abacusnin.github.io/PQC-Starch/" target="_blank" rel="noopener noreferrer">Buyer workbook</a><a href="https://abacusnin.github.io/">Abacus</a></div>
+    </div>
+  </header>
+  <div class="workspace">
+    <aside class="sidebar" aria-label="Workspace navigation">
+      <p class="nav-label">Engagement workspace</p>
+      <nav class="section-nav" aria-label="Sections">
+        <button type="button" data-tab="overview" aria-current="page"><span class="nav-icon" aria-hidden="true">◫</span>Overview</button>
+        <button type="button" data-tab="inventory"><span class="nav-icon" aria-hidden="true">▤</span>Crypto inventory<span id="nav-asset-count" class="nav-count">0</span></button>
+        <button type="button" data-tab="coverage"><span class="nav-icon" aria-hidden="true">◎</span>Scope &amp; coverage</button>
+        <button type="button" data-tab="actions"><span class="nav-icon" aria-hidden="true">☑</span>Migration actions</button>
+        <button type="button" data-tab="method"><span class="nav-icon" aria-hidden="true">≡</span>Operating method</button>
+        <button type="button" data-tab="sources"><span class="nav-icon" aria-hidden="true">⌑</span>Source register</button>
+        <button type="button" data-tab="engagement"><span class="nav-icon" aria-hidden="true">⚙</span>Engagement details</button>
+      </nav>
+      <div class="sidebar-note"><strong>Evidence before conclusions.</strong><p>Track what is known, what remains unverified, and who owns the next action.</p><p class="small">Version 0.1.0<br>Policy checked 3 December 2026</p></div>
+    </aside>
+    <main id="main" tabindex="-1">
+      <div class="page-top">
+        <div><p class="eyebrow">Discovery · Assessment · Migration</p><h1 id="page-title">Engagement overview</h1><p id="engagement-subtitle" class="muted">New engagement · Applicability undetermined</p></div>
+        <div class="toolbar" aria-label="Import and export">
+          <button type="button" id="import-button" class="button secondary">Import JSON</button>
+          <button type="button" id="export-button" class="button primary">Export JSON</button>
+          <button type="button" id="print-button" class="button secondary">Print report</button>
+          <input id="import-file" type="file" accept=".json,application/json" hidden>
+        </div>
+      </div>
+      <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+      <div id="policy-notice" class="notice error" role="alert" hidden>Assessment policy is unavailable. Restore policy.js before relying on triage results.</div>
+      <div class="privacy-strip"><span aria-hidden="true">◈</span><p>Assessment data stays in this browser session unless you export it. Hosting may log visits. Refreshing or closing this page discards unsaved work.</p></div>
+
+      <section id="panel-overview" class="panel" aria-labelledby="overview-heading">
+        <h2 id="overview-heading" class="sr-only">Engagement overview</h2>
+        <div id="metrics" class="metric-grid"></div>
+        <div class="overview-grid">
+          <article class="card start-card"><div class="card-heading"><h2 id="start-heading">Start with the scope</h2><span class="badge neutral">Operator-led</span></div><p id="start-copy">Define the engagement, record the surfaces you will assess, then add observations or import a collector inventory.</p><div class="button-row"><button type="button" class="button primary" data-go="engagement">Define engagement</button><button type="button" class="button secondary" id="demo-button">Explore fictional example</button></div><p class="small muted">The example is synthetic. This application records and assesses evidence; it does not scan networks or change cryptography.</p></article>
+          <article class="card"><div class="card-heading"><h2>Coverage matters</h2><button type="button" class="text-button" data-go="coverage">Open register</button></div><div id="coverage-summary"></div><p class="small muted">These are operator-declared scope entries. A clean inventory does not establish estate-wide coverage.</p></article>
+        </div>
+        <article class="card"><div class="card-heading"><div><h2>Investigation queue</h2><p class="muted">Priorities explain what to investigate or plan first.</p></div><button type="button" class="button secondary" data-go="inventory">Open inventory</button></div><div id="priority-list"></div></article>
+        <div class="boundary-note"><strong>What a result means</strong><p>Classical public-key cryptography can require quantum migration without being broken today. A recognized PQC algorithm is a candidate for validation, not proof of deployment or compliance. Unknowns stay visible.</p></div>
+      </section>
+
+      <section id="panel-inventory" class="panel" aria-labelledby="inventory-heading" hidden>
+        <div class="section-heading"><div><h2 id="inventory-heading">Cryptographic assets</h2><p class="muted">One record per cryptographic purpose and observation. Keep key exchange and signature evidence separate.</p></div><div class="button-row"><button id="csv-button" type="button" class="button secondary">Export CSV</button><button id="add-asset" type="button" class="button primary">Add asset</button></div></div>
+        <div class="filter-bar"><label class="search-field">Search inventory<input id="asset-search" type="search" placeholder="Name, algorithm, owner, location…"></label><label>Priority<select id="priority-filter"><option value="">All priorities</option><option value="P1">P1 · First wave</option><option value="P2">P2 · Planned review</option><option value="P3">P3 · Validate &amp; track</option></select></label><label>Assessment<select id="category-filter"><option value="">All categories</option><option value="unknown">Evidence gap</option><option value="legacy_review">Legacy review</option><option value="quantum_migration">Quantum migration</option><option value="pqc_candidate">PQC candidate</option><option value="symmetric_review">Symmetric review</option><option value="contextual_review">Context needed</option></select></label></div>
+        <p id="asset-results" class="small muted" aria-live="polite"></p>
+        <div class="table-wrap"><table class="inventory-table"><thead><tr><th scope="col">Asset / purpose</th><th scope="col">Cryptography</th><th scope="col">Evidence</th><th scope="col">Assessment</th><th scope="col">Migration</th><th scope="col">Review</th></tr></thead><tbody id="asset-rows"></tbody></table></div>
+        <div id="inventory-empty" class="empty-state"><h3>No cryptographic observations yet</h3><p>Add an asset manually or import JSON from the local collector. An empty inventory is not a security assessment.</p></div>
+      </section>
+
+      <section id="panel-coverage" class="panel" aria-labelledby="coverage-heading" hidden>
+        <div class="section-heading"><div><h2 id="coverage-heading">Scope and collection coverage</h2><p class="muted">Record both the surfaces examined and the gaps, exclusions, and collection limits.</p></div><button id="add-coverage" type="button" class="button primary">Add scope entry</button></div>
+        <div class="callout"><strong>Suggested surfaces</strong><p>TLS and load balancers; VPN/IPsec and SSH; PKI and identity; software signing; firmware and roots of trust; applications and libraries; databases and storage; backups and historical copies; vendor-managed services.</p></div>
+        <div id="coverage-list" class="record-grid"></div>
+        <div id="collector-summary" class="card" hidden></div>
+      </section>
+
+      <section id="panel-actions" class="panel" aria-labelledby="actions-heading" hidden>
+        <div class="section-heading"><div><h2 id="actions-heading">Migration action register</h2><p class="muted">Assign an owner, a target date, and the evidence required to close each action.</p></div><button id="add-action" type="button" class="button primary">Add action</button></div>
+        <div class="callout"><strong>Completion requires evidence</strong><p>A configuration change, key rotation, or vendor roadmap does not establish that older data, negotiated sessions, or trust chains migrated. Record the validation and recovery checks relevant to the affected assets.</p></div>
+        <div id="action-list" class="record-grid"></div>
+      </section>
+
+      <section id="panel-method" class="panel" aria-labelledby="method-heading" hidden>
+        <div class="section-heading"><div><h2 id="method-heading">A repeatable operating method</h2><p class="muted">Use the same evidence model internally, under contract, or in a volunteer engagement.</p></div></div>
+        <article class="card"><h3>Establish the engagement before collecting</h3><p>Record the accountable owner, assets and tenants in scope, exclusions, authorized collection methods, maintenance windows, evidence handling, escalation contacts, and acceptance criteria. For contracted or volunteer work, the system owner supplies written authorization and decides production changes.</p><p>Use the local collector on approved paths. Obtain configuration exports, vendor evidence, and observed negotiation results through the organization's approved tools. Add each surface and its limits to the coverage register.</p><div class="button-row"><button type="button" class="button secondary" data-go="engagement">Engagement details</button><button type="button" class="button secondary" data-go="coverage">Coverage register</button></div></article>
+        <h3 class="subsection-heading">NSA's six immediate actions</h3>
+        <p class="muted">Mapped from <a href="https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF" target="_blank" rel="noopener noreferrer">Immediate Actions to Push Toward Post-Quantum</a>, December 2026, version 1.0. CNSA requirements are specific to applicable national security systems.</p>
+        <div id="method-steps" class="method-grid"></div>
+        <article class="card"><h3>Apply evidence discipline</h3><dl class="definition-list"><dt>Observed</dt><dd>A recorded test, parsed artifact, or runtime observation with a reference and date. State exactly what was observed.</dd><dt>Configured</dt><dd>A setting or configuration export. It does not prove which option a connection actually negotiated.</dd><dt>Declared</dt><dd>A supplier or owner assertion. Link it to the exact product, version, and deployment.</dd><dt>Inferred</dt><dd>A source-code token, dependency, or historical clue. Confirm its operational use.</dd><dt>Unknown</dt><dd>Evidence is missing, inaccessible, unsupported, or insufficient. Assign follow-up work.</dd></dl></article>
+        <article class="card"><h3>Plan, test, and hand over</h3><p>Choose supported vendor migration paths. Pilot with representative clients and trust chains, verify interoperability and fallback behavior, test recovery and rollback, then authorize production changes. Retest actual use and retained data. Give the owner an inventory, evidence index, exceptions with expiry dates, a migration register, and an operating cadence.</p><p class="small muted">This workbench supports records and triage. It performs no network probing, live traffic detection, certificate reissuance, signing, key rotation, or re-encryption. It issues no NSA endorsement, FIPS validation, or compliance determination.</p></article>
+        <article class="card"><h3>Companion resources</h3><p>The fillable runbook supplies the procedures and engagement forms. The Python package collects bounded local evidence and produces the same inventory format.</p><div class="button-row"><a class="button secondary" href="./downloads/R7_PQC_Runbook.pdf" download>Fillable runbook</a><a class="button secondary" href="./downloads/r7_pqc-0.1.0-py3-none-any.whl" download>Python wheel</a><a class="button secondary" href="./downloads/R7_PQC_Source.zip" download>Source bundle</a></div><p class="small muted">The wheel is a local installation artifact. A public PyPI release is a separate publishing step.</p></article>
+      </section>
+
+      <section id="panel-sources" class="panel" aria-labelledby="sources-heading" hidden>
+        <div class="section-heading"><div><h2 id="sources-heading">Source and policy register</h2><p class="muted">Keep the authority, version, applicability, and check date alongside the assessment.</p></div><button id="add-source" type="button" class="button primary">Add source</button></div>
+        <div class="callout"><strong>Applicability is an engagement decision</strong><p>General enterprise triage does not inherit NSS deadlines. Select and document the applicable policy before setting target algorithms and dates. Source status is a reviewer record, not an automated validity check.</p></div>
+        <div id="source-list" class="record-grid"></div>
+      </section>
+
+      <section id="panel-engagement" class="panel" aria-labelledby="engagement-heading" hidden>
+        <div class="section-heading"><div><h2 id="engagement-heading">Engagement details</h2><p class="muted">These fields travel with your inventory and report.</p></div></div>
+        <form id="engagement-form" class="card"><div id="engagement-fields" class="form-grid"></div><div class="form-actions"><button type="submit" class="button primary">Save details</button><span class="small muted">Stored in this session. Export JSON to retain your work.</span></div></form>
+        <div class="boundary-note"><h3>Quantum horizon is a scenario input</h3><p>If you supply a planning horizon, the workbench flags relevant confidentiality dependencies when the required protection lifetime plus migration time reaches that horizon. Leaving any value blank leaves the result undetermined. It does not predict when a cryptographically relevant quantum computer will exist.</p></div>
+        <div class="danger-zone"><div><h3>Clear this engagement</h3><p>Export your work first. Clearing removes the current in-memory assessment.</p></div><button id="clear-button" type="button" class="button danger">New blank engagement</button></div>
+      </section>
+      <footer class="workspace-footer"><span>R7 PQC · v0.1.0 · <a href="./LICENSE.txt">MIT License</a></span><span>Evidence-led migration planning</span><span id="memory-status">No assessment saved to disk</span></footer>
+    </main>
+  </div>
+  <section id="print-report" aria-label="Printable engagement report"></section>
+  <dialog id="editor-dialog" aria-labelledby="editor-title"><form id="editor-form"><div class="dialog-heading"><h2 id="editor-title">Edit record</h2><button type="button" id="close-editor" class="button secondary">Close</button></div><p id="editor-description" class="muted"></p><div id="editor-fields" class="form-grid"></div><div id="editor-assessment" class="callout" hidden></div><div id="editor-error" class="notice error" role="alert" hidden></div><div class="dialog-actions"><button type="button" id="delete-record" class="button danger" hidden>Delete record</button><div class="button-row"><button type="button" id="cancel-editor" class="button secondary">Cancel</button><button type="submit" class="button primary">Save record</button></div></div></form></dialog>
+  <noscript><div class="noscript">JavaScript is required for the local workbench. No assessment data is sent to a server.</div></noscript>
+</body>
+</html>

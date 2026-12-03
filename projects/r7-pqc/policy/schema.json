@@ -1,0 +1,414 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "R7 PQC inventory 1.0",
+  "description": "Structural interchange. Application validation also checks unique IDs, references, dates, finite numbers and nesting. This schema is not an assessment.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "engagement",
+    "assets",
+    "coverage",
+    "actions",
+    "sources"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "engagement": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 20000,
+          "minLength": 1
+        },
+        "organization": {
+          "type": "string",
+          "maxLength": 20000
+        },
+        "owner": {
+          "type": "string",
+          "maxLength": 20000
+        },
+        "scope": {
+          "type": "string",
+          "maxLength": 20000
+        },
+        "authorization_ref": {
+          "type": "string",
+          "maxLength": 20000
+        },
+        "assessment_date": {
+          "type": "string",
+          "maxLength": 20000
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 20000
+        },
+        "mode": {
+          "enum": [
+            "internal",
+            "contracted",
+            "volunteer"
+          ]
+        },
+        "profile": {
+          "enum": [
+            "general",
+            "nss",
+            "undetermined"
+          ]
+        },
+        "quantum_horizon_years": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        }
+      },
+      "required": [
+        "id",
+        "organization",
+        "owner",
+        "scope",
+        "authorization_ref",
+        "assessment_date",
+        "notes",
+        "mode",
+        "profile",
+        "quantum_horizon_years"
+      ],
+      "additionalProperties": true
+    },
+    "assets": {
+      "type": "array",
+      "maxItems": 10000,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "maxLength": 20000,
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 20000,
+            "minLength": 1
+          },
+          "owner": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "location": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "algorithm": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "protocol": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "version": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "evidence_ref": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "observed_at": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "target": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "due_date": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "notes": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "asset_type": {
+            "enum": [
+              "application",
+              "endpoint",
+              "network",
+              "database",
+              "storage",
+              "backup",
+              "firmware",
+              "pki",
+              "other"
+            ]
+          },
+          "purpose": {
+            "enum": [
+              "key_establishment",
+              "signature",
+              "data_encryption",
+              "key_wrapping",
+              "hash",
+              "password_hash",
+              "unknown"
+            ]
+          },
+          "evidence_type": {
+            "enum": [
+              "observed",
+              "configured",
+              "declared",
+              "inferred",
+              "unknown"
+            ]
+          },
+          "internet_exposed": {
+            "enum": [
+              "yes",
+              "no",
+              "unknown"
+            ]
+          },
+          "criticality": {
+            "enum": [
+              "high",
+              "medium",
+              "low",
+              "unknown"
+            ]
+          },
+          "hardware_bound": {
+            "enum": [
+              "yes",
+              "no",
+              "unknown"
+            ]
+          },
+          "vendor_status": {
+            "enum": [
+              "available",
+              "roadmap",
+              "unavailable",
+              "unknown"
+            ]
+          },
+          "migration_status": {
+            "enum": [
+              "not_started",
+              "planned",
+              "in_progress",
+              "verified",
+              "exception"
+            ]
+          },
+          "key_bits": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1
+          },
+          "confidentiality_years": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "migration_years": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "depends_on": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "owner",
+          "location",
+          "algorithm",
+          "protocol",
+          "version",
+          "evidence_ref",
+          "observed_at",
+          "target",
+          "due_date",
+          "notes",
+          "asset_type",
+          "purpose",
+          "evidence_type",
+          "internet_exposed",
+          "criticality",
+          "hardware_bound",
+          "vendor_status",
+          "migration_status",
+          "key_bits",
+          "confidentiality_years",
+          "migration_years"
+        ],
+        "additionalProperties": true
+      }
+    },
+    "coverage": {
+      "type": "array",
+      "maxItems": 10000,
+      "items": {
+        "type": "object",
+        "properties": {
+          "surface": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "method": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "evidence_ref": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "limitations": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "status": {
+            "enum": [
+              "assessed",
+              "partial",
+              "not_assessed",
+              "excluded"
+            ]
+          }
+        },
+        "required": [
+          "surface",
+          "method",
+          "evidence_ref",
+          "limitations",
+          "status"
+        ],
+        "additionalProperties": true
+      }
+    },
+    "actions": {
+      "type": "array",
+      "maxItems": 10000,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "title": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "owner": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "due_date": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "evidence_ref": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "notes": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "status": {
+            "enum": [
+              "open",
+              "in_progress",
+              "blocked",
+              "done"
+            ]
+          },
+          "asset_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "owner",
+          "due_date",
+          "evidence_ref",
+          "notes",
+          "status",
+          "asset_ids"
+        ],
+        "additionalProperties": true
+      }
+    },
+    "sources": {
+      "type": "array",
+      "maxItems": 10000,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "title": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "url": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "checked_at": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "status": {
+            "enum": [
+              "verified",
+              "partial",
+              "pending"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "url",
+          "checked_at",
+          "status"
+        ],
+        "additionalProperties": true
+      }
+    },
+    "collector": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,13 @@
+include README.md
+include pyproject.toml
+include MANIFEST.in
+include LICENSE
+recursive-include docs *.md *.pdf *.json
+recursive-include policy *.json
+recursive-include examples *.json *.csv *.md *.conf
+recursive-include scripts *.py
+recursive-include release *.yml
+recursive-include tests *.py *.cjs
+recursive-include web *.html *.js *.css *.md *.txt
+prune web/downloads
+global-exclude __pycache__ *.py[cod]

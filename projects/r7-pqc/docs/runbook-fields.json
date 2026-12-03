@@ -1,0 +1,3441 @@
+{
+  "document": "R7_PQC_Runbook.pdf",
+  "version": "0.1.0",
+  "as_of": "2026-12-03",
+  "pages": 20,
+  "field_count": 214,
+  "note": "Independent page fields; not automatically synchronized with JSON workbench. No private keys, credentials or plaintext.",
+  "fields": [
+    {
+      "name": "p01_engagement_id",
+      "page": 1,
+      "label": "Engagement ID",
+      "type": "text",
+      "rect": [
+        42.0,
+        552.5999999999999,
+        300.0,
+        574.5999999999999
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": "engagement.id"
+    },
+    {
+      "name": "p01_organization",
+      "page": 1,
+      "label": "Organization",
+      "type": "text",
+      "rect": [
+        312.0,
+        552.5999999999999,
+        570.0,
+        574.5999999999999
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": "engagement.organization"
+    },
+    {
+      "name": "p01_owner",
+      "page": 1,
+      "label": "Accountable owner",
+      "type": "text",
+      "rect": [
+        42.0,
+        506.5999999999999,
+        300.0,
+        528.5999999999999
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": "engagement.owner"
+    },
+    {
+      "name": "p01_mode",
+      "page": 1,
+      "label": "Engagement mode",
+      "type": "choice",
+      "rect": [
+        312.0,
+        506.5999999999999,
+        570.0,
+        528.5999999999999
+      ],
+      "default": "internal",
+      "options": [
+        "internal",
+        "contracted",
+        "volunteer"
+      ],
+      "schema_path": "engagement.mode"
+    },
+    {
+      "name": "p01_date",
+      "page": 1,
+      "label": "Assessment date (YYYY-MM-DD)",
+      "type": "text",
+      "rect": [
+        42.0,
+        460.5999999999999,
+        300.0,
+        482.5999999999999
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": "engagement.assessment_date"
+    },
+    {
+      "name": "p01_profile",
+      "page": 1,
+      "label": "Applicable profile",
+      "type": "choice",
+      "rect": [
+        312.0,
+        460.5999999999999,
+        570.0,
+        482.5999999999999
+      ],
+      "default": "undetermined",
+      "options": [
+        "undetermined",
+        "general",
+        "nss"
+      ],
+      "schema_path": "engagement.profile"
+    },
+    {
+      "name": "p02_authority",
+      "page": 2,
+      "label": "Authorization / agreement reference",
+      "type": "text",
+      "rect": [
+        42.0,
+        482.5000000000001,
+        300.0,
+        504.5000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": "engagement.authorization_ref"
+    },
+    {
+      "name": "p02_approver",
+      "page": 2,
+      "label": "Authorizing person and role",
+      "type": "text",
+      "rect": [
+        312.0,
+        482.5000000000001,
+        570.0,
+        504.5000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p02_scope",
+      "page": 2,
+      "label": "Explicit targets, tenants, paths and allowed methods",
+      "type": "text",
+      "rect": [
+        42.0,
+        421.5000000000001,
+        570.0,
+        458.5000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": "engagement.scope"
+    },
+    {
+      "name": "p02_excluded",
+      "page": 2,
+      "label": "Exclusions and third-party boundaries",
+      "type": "text",
+      "rect": [
+        42.0,
+        367.5000000000001,
+        570.0,
+        397.5000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p02_window",
+      "page": 2,
+      "label": "Approved window and timezone",
+      "type": "text",
+      "rect": [
+        42.0,
+        321.5000000000001,
+        300.0,
+        343.5000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p02_contact",
+      "page": 2,
+      "label": "Stop / incident contact and channel",
+      "type": "text",
+      "rect": [
+        312.0,
+        321.5000000000001,
+        570.0,
+        343.5000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p02_stop",
+      "page": 2,
+      "label": "Stop conditions and escalation procedure",
+      "type": "text",
+      "rect": [
+        42.0,
+        267.5000000000001,
+        570.0,
+        297.5000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p02_handling",
+      "page": 2,
+      "label": "Evidence location, access, retention and deletion owner",
+      "type": "text",
+      "rect": [
+        42.0,
+        213.5000000000001,
+        570.0,
+        243.5000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p02_approved",
+      "page": 2,
+      "label": "Scope approved",
+      "type": "checkbox",
+      "rect": [
+        42.0,
+        190.5000000000001,
+        53.0,
+        201.5000000000001
+      ],
+      "default": "/Off",
+      "options": [
+        "/Off",
+        "/Yes"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p02_contact_checked",
+      "page": 2,
+      "label": "Contact confirmed",
+      "type": "checkbox",
+      "rect": [
+        218.0,
+        190.5000000000001,
+        229.0,
+        201.5000000000001
+      ],
+      "default": "/Off",
+      "options": [
+        "/Off",
+        "/Yes"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p02_methods_agreed",
+      "page": 2,
+      "label": "Methods agreed",
+      "type": "checkbox",
+      "rect": [
+        394.0,
+        190.5000000000001,
+        405.0,
+        201.5000000000001
+      ],
+      "default": "/Off",
+      "options": [
+        "/Off",
+        "/Yes"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p02_gate_status",
+      "page": 2,
+      "label": "Procedure status",
+      "type": "choice",
+      "rect": [
+        42.0,
+        138.5000000000001,
+        300.0,
+        160.5000000000001
+      ],
+      "default": "not_started",
+      "options": [
+        "not_started",
+        "in_progress",
+        "blocked",
+        "complete"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p02_gate_evidence",
+      "page": 2,
+      "label": "Reviewer / completion evidence reference",
+      "type": "text",
+      "rect": [
+        312.0,
+        138.5000000000001,
+        570.0,
+        160.5000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p03_profile",
+      "page": 3,
+      "label": "Profile",
+      "type": "choice",
+      "rect": [
+        42.0,
+        342.5,
+        210.0,
+        364.5
+      ],
+      "default": "undetermined",
+      "options": [
+        "undetermined",
+        "general",
+        "nss"
+      ],
+      "schema_path": "engagement.profile"
+    },
+    {
+      "name": "p03_authority",
+      "page": 3,
+      "label": "Decision authority",
+      "type": "text",
+      "rect": [
+        222.0,
+        342.5,
+        390.0,
+        364.5
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p03_reviewed",
+      "page": 3,
+      "label": "Source review date",
+      "type": "text",
+      "rect": [
+        402.0,
+        342.5,
+        570.0,
+        364.5
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p03_basis",
+      "page": 3,
+      "label": "Policy / contract / designation and evidence reference",
+      "type": "text",
+      "rect": [
+        42.0,
+        288.5,
+        570.0,
+        318.5
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p03_milestones",
+      "page": 3,
+      "label": "Applicable dates, exceptions and unresolved questions",
+      "type": "text",
+      "rect": [
+        42.0,
+        231.5,
+        570.0,
+        264.5
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p03_gate_status",
+      "page": 3,
+      "label": "Procedure status",
+      "type": "choice",
+      "rect": [
+        42.0,
+        139.3,
+        300.0,
+        161.3
+      ],
+      "default": "not_started",
+      "options": [
+        "not_started",
+        "in_progress",
+        "blocked",
+        "complete"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p03_gate_evidence",
+      "page": 3,
+      "label": "Reviewer / completion evidence reference",
+      "type": "text",
+      "rect": [
+        312.0,
+        139.3,
+        570.0,
+        161.3
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p04_action_owner",
+      "page": 4,
+      "label": "Crosswalk owner",
+      "type": "text",
+      "rect": [
+        42.0,
+        294.4,
+        300.0,
+        316.4
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p04_review_date",
+      "page": 4,
+      "label": "Review date",
+      "type": "text",
+      "rect": [
+        312.0,
+        294.4,
+        570.0,
+        316.4
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p04_exceptions",
+      "page": 4,
+      "label": "Excluded / blocked actions and linked mitigation IDs",
+      "type": "text",
+      "rect": [
+        42.0,
+        233.39999999999998,
+        570.0,
+        270.4
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p04_gate_status",
+      "page": 4,
+      "label": "Procedure status",
+      "type": "choice",
+      "rect": [
+        42.0,
+        141.2,
+        300.0,
+        163.2
+      ],
+      "default": "not_started",
+      "options": [
+        "not_started",
+        "in_progress",
+        "blocked",
+        "complete"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p04_gate_evidence",
+      "page": 4,
+      "label": "Reviewer / completion evidence reference",
+      "type": "text",
+      "rect": [
+        312.0,
+        141.2,
+        570.0,
+        163.2
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p05_surface_1",
+      "page": 5,
+      "label": "1. Surface / asset group",
+      "type": "text",
+      "rect": [
+        42.0,
+        457.1,
+        300.0,
+        477.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p05_status_1",
+      "page": 5,
+      "label": "Coverage status",
+      "type": "choice",
+      "rect": [
+        312.0,
+        457.1,
+        570.0,
+        477.1
+      ],
+      "default": "not_assessed",
+      "options": [
+        "not_assessed",
+        "partial",
+        "assessed",
+        "excluded"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p05_method_1",
+      "page": 5,
+      "label": "Method and evidence reference",
+      "type": "text",
+      "rect": [
+        42.0,
+        410.1,
+        300.0,
+        437.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p05_limits_1",
+      "page": 5,
+      "label": "Limitations / missing coverage",
+      "type": "text",
+      "rect": [
+        312.0,
+        410.1,
+        570.0,
+        437.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p05_surface_2",
+      "page": 5,
+      "label": "2. Surface / asset group",
+      "type": "text",
+      "rect": [
+        42.0,
+        367.1,
+        300.0,
+        387.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p05_status_2",
+      "page": 5,
+      "label": "Coverage status",
+      "type": "choice",
+      "rect": [
+        312.0,
+        367.1,
+        570.0,
+        387.1
+      ],
+      "default": "not_assessed",
+      "options": [
+        "not_assessed",
+        "partial",
+        "assessed",
+        "excluded"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p05_method_2",
+      "page": 5,
+      "label": "Method and evidence reference",
+      "type": "text",
+      "rect": [
+        42.0,
+        320.1,
+        300.0,
+        347.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p05_limits_2",
+      "page": 5,
+      "label": "Limitations / missing coverage",
+      "type": "text",
+      "rect": [
+        312.0,
+        320.1,
+        570.0,
+        347.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p05_surface_3",
+      "page": 5,
+      "label": "3. Surface / asset group",
+      "type": "text",
+      "rect": [
+        42.0,
+        277.1,
+        300.0,
+        297.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p05_status_3",
+      "page": 5,
+      "label": "Coverage status",
+      "type": "choice",
+      "rect": [
+        312.0,
+        277.1,
+        570.0,
+        297.1
+      ],
+      "default": "not_assessed",
+      "options": [
+        "not_assessed",
+        "partial",
+        "assessed",
+        "excluded"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p05_method_3",
+      "page": 5,
+      "label": "Method and evidence reference",
+      "type": "text",
+      "rect": [
+        42.0,
+        230.10000000000002,
+        300.0,
+        257.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p05_limits_3",
+      "page": 5,
+      "label": "Limitations / missing coverage",
+      "type": "text",
+      "rect": [
+        312.0,
+        230.10000000000002,
+        570.0,
+        257.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p05_gaps_owner",
+      "page": 5,
+      "label": "Gap owner / next collection date",
+      "type": "text",
+      "rect": [
+        42.0,
+        185.10000000000002,
+        300.0,
+        207.10000000000002
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p05_coverage_ref",
+      "page": 5,
+      "label": "Full coverage-register reference",
+      "type": "text",
+      "rect": [
+        312.0,
+        185.10000000000002,
+        570.0,
+        207.10000000000002
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p05_gate_status",
+      "page": 5,
+      "label": "Procedure status",
+      "type": "choice",
+      "rect": [
+        42.0,
+        139.10000000000002,
+        300.0,
+        161.10000000000002
+      ],
+      "default": "not_started",
+      "options": [
+        "not_started",
+        "in_progress",
+        "blocked",
+        "complete"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p05_gate_evidence",
+      "page": 5,
+      "label": "Reviewer / completion evidence reference",
+      "type": "text",
+      "rect": [
+        312.0,
+        139.10000000000002,
+        570.0,
+        161.10000000000002
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p06_id",
+      "page": 6,
+      "label": "Asset record ID",
+      "type": "text",
+      "rect": [
+        42.0,
+        495.30000000000007,
+        300.0,
+        517.3000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": "assets[].id"
+    },
+    {
+      "name": "p06_name",
+      "page": 6,
+      "label": "Name / related system ID",
+      "type": "text",
+      "rect": [
+        312.0,
+        495.30000000000007,
+        570.0,
+        517.3000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": "assets[].name"
+    },
+    {
+      "name": "p06_owner",
+      "page": 6,
+      "label": "Owner",
+      "type": "text",
+      "rect": [
+        42.0,
+        449.30000000000007,
+        300.0,
+        471.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": "assets[].owner"
+    },
+    {
+      "name": "p06_location",
+      "page": 6,
+      "label": "Location / product / version",
+      "type": "text",
+      "rect": [
+        312.0,
+        449.30000000000007,
+        570.0,
+        471.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": "assets[].location"
+    },
+    {
+      "name": "p06_algorithm",
+      "page": 6,
+      "label": "Algorithm and parameter set",
+      "type": "text",
+      "rect": [
+        42.0,
+        403.30000000000007,
+        300.0,
+        425.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": "assets[].algorithm"
+    },
+    {
+      "name": "p06_purpose",
+      "page": 6,
+      "label": "Purpose",
+      "type": "choice",
+      "rect": [
+        312.0,
+        403.30000000000007,
+        570.0,
+        425.30000000000007
+      ],
+      "default": "unknown",
+      "options": [
+        "unknown",
+        "key_establishment",
+        "signature",
+        "data_encryption",
+        "key_wrapping",
+        "hash",
+        "password_hash"
+      ],
+      "schema_path": "assets[].purpose"
+    },
+    {
+      "name": "p06_key_bits",
+      "page": 6,
+      "label": "Key bits / curve / group; do not guess",
+      "type": "text",
+      "rect": [
+        42.0,
+        357.30000000000007,
+        300.0,
+        379.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p06_evidence_type",
+      "page": 6,
+      "label": "Evidence type",
+      "type": "choice",
+      "rect": [
+        312.0,
+        357.30000000000007,
+        570.0,
+        379.30000000000007
+      ],
+      "default": "unknown",
+      "options": [
+        "unknown",
+        "observed",
+        "configured",
+        "declared",
+        "inferred"
+      ],
+      "schema_path": "assets[].evidence_type"
+    },
+    {
+      "name": "p06_evidence_ref",
+      "page": 6,
+      "label": "Evidence reference and observation time",
+      "type": "text",
+      "rect": [
+        42.0,
+        306.30000000000007,
+        570.0,
+        333.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": "assets[].evidence_ref"
+    },
+    {
+      "name": "p06_uncertainty",
+      "page": 6,
+      "label": "Limitations, conflicting evidence and next verification",
+      "type": "text",
+      "rect": [
+        42.0,
+        245.30000000000007,
+        570.0,
+        282.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p06_state",
+      "page": 6,
+      "label": "Migration status",
+      "type": "choice",
+      "rect": [
+        42.0,
+        199.30000000000007,
+        300.0,
+        221.30000000000007
+      ],
+      "default": "not_started",
+      "options": [
+        "not_started",
+        "planned",
+        "in_progress",
+        "verified",
+        "exception"
+      ],
+      "schema_path": "assets[].migration_status"
+    },
+    {
+      "name": "p06_due",
+      "page": 6,
+      "label": "Next action owner / due date",
+      "type": "text",
+      "rect": [
+        312.0,
+        199.30000000000007,
+        570.0,
+        221.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p06_gate_status",
+      "page": 6,
+      "label": "Procedure status",
+      "type": "choice",
+      "rect": [
+        42.0,
+        153.30000000000007,
+        300.0,
+        175.30000000000007
+      ],
+      "default": "not_started",
+      "options": [
+        "not_started",
+        "in_progress",
+        "blocked",
+        "complete"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p06_gate_evidence",
+      "page": 6,
+      "label": "Reviewer / completion evidence reference",
+      "type": "text",
+      "rect": [
+        312.0,
+        153.30000000000007,
+        570.0,
+        175.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p07_target",
+      "page": 7,
+      "label": "Endpoint / SNI / port",
+      "type": "text",
+      "rect": [
+        42.0,
+        460.3000000000001,
+        300.0,
+        487.3000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p07_path",
+      "page": 7,
+      "label": "Client, termination path and vantage",
+      "type": "text",
+      "rect": [
+        312.0,
+        460.3000000000001,
+        570.0,
+        487.3000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p07_supported",
+      "page": 7,
+      "label": "Supported choices - evidence reference",
+      "type": "text",
+      "rect": [
+        42.0,
+        409.3000000000001,
+        300.0,
+        436.3000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p07_configured",
+      "page": 7,
+      "label": "Configured choices - evidence reference",
+      "type": "text",
+      "rect": [
+        312.0,
+        409.3000000000001,
+        570.0,
+        436.3000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p07_protocol_cipher",
+      "page": 7,
+      "label": "Negotiated protocol and symmetric cipher",
+      "type": "text",
+      "rect": [
+        42.0,
+        358.3000000000001,
+        300.0,
+        385.3000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p07_group",
+      "page": 7,
+      "label": "Negotiated group; unknown if not collected",
+      "type": "text",
+      "rect": [
+        312.0,
+        358.3000000000001,
+        570.0,
+        385.3000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p07_cert",
+      "page": 7,
+      "label": "Certificate public key and issuer signature",
+      "type": "text",
+      "rect": [
+        42.0,
+        307.3000000000001,
+        300.0,
+        334.3000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p07_chain",
+      "page": 7,
+      "label": "Trust chain / hostname / validity result",
+      "type": "text",
+      "rect": [
+        312.0,
+        307.3000000000001,
+        570.0,
+        334.3000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p07_sig",
+      "page": 7,
+      "label": "Handshake signature / evidence gap",
+      "type": "text",
+      "rect": [
+        42.0,
+        256.3000000000001,
+        300.0,
+        283.3000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p07_fallback",
+      "page": 7,
+      "label": "Fallback, peer and denial tests",
+      "type": "text",
+      "rect": [
+        312.0,
+        256.3000000000001,
+        570.0,
+        283.3000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p07_tls_next",
+      "page": 7,
+      "label": "Target / owner / action ID / due date",
+      "type": "text",
+      "rect": [
+        42.0,
+        205.30000000000013,
+        570.0,
+        232.30000000000013
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p07_gate_status",
+      "page": 7,
+      "label": "Procedure status",
+      "type": "choice",
+      "rect": [
+        42.0,
+        159.30000000000013,
+        300.0,
+        181.30000000000013
+      ],
+      "default": "not_started",
+      "options": [
+        "not_started",
+        "in_progress",
+        "blocked",
+        "complete"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p07_gate_evidence",
+      "page": 7,
+      "label": "Reviewer / completion evidence reference",
+      "type": "text",
+      "rect": [
+        312.0,
+        159.30000000000013,
+        570.0,
+        181.30000000000013
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p08_pki_id",
+      "page": 8,
+      "label": "PKI / CA hierarchy ID",
+      "type": "text",
+      "rect": [
+        42.0,
+        431.90000000000003,
+        300.0,
+        453.90000000000003
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p08_ca_owner",
+      "page": 8,
+      "label": "CA / trust-store owner",
+      "type": "text",
+      "rect": [
+        312.0,
+        431.90000000000003,
+        570.0,
+        453.90000000000003
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p08_current",
+      "page": 8,
+      "label": "Current chain and dependent clients",
+      "type": "text",
+      "rect": [
+        42.0,
+        377.90000000000003,
+        300.0,
+        407.90000000000003
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p08_target",
+      "page": 8,
+      "label": "Target hierarchy / vendor support",
+      "type": "text",
+      "rect": [
+        312.0,
+        377.90000000000003,
+        570.0,
+        407.90000000000003
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p08_stages",
+      "page": 8,
+      "label": "Trust deployment, test issuance and canary sequence",
+      "type": "text",
+      "rect": [
+        42.0,
+        323.90000000000003,
+        570.0,
+        353.90000000000003
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p08_retire",
+      "page": 8,
+      "label": "Old-chain retirement criteria and recovery path",
+      "type": "text",
+      "rect": [
+        42.0,
+        269.90000000000003,
+        570.0,
+        299.90000000000003
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p08_trust_test",
+      "page": 8,
+      "label": "Verifier trust tested",
+      "type": "checkbox",
+      "rect": [
+        42.0,
+        246.90000000000003,
+        53.0,
+        257.90000000000003
+      ],
+      "default": "/Off",
+      "options": [
+        "/Off",
+        "/Yes"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p08_reissue_test",
+      "page": 8,
+      "label": "Reissue path tested",
+      "type": "checkbox",
+      "rect": [
+        218.0,
+        246.90000000000003,
+        229.0,
+        257.90000000000003
+      ],
+      "default": "/Off",
+      "options": [
+        "/Off",
+        "/Yes"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p08_revocation_test",
+      "page": 8,
+      "label": "Revocation tested",
+      "type": "checkbox",
+      "rect": [
+        394.0,
+        246.90000000000003,
+        405.0,
+        257.90000000000003
+      ],
+      "default": "/Off",
+      "options": [
+        "/Off",
+        "/Yes"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p08_review_owner",
+      "page": 8,
+      "label": "Operator / reviewer",
+      "type": "text",
+      "rect": [
+        42.0,
+        194.90000000000003,
+        210.0,
+        216.90000000000003
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p08_review_date",
+      "page": 8,
+      "label": "Date (YYYY-MM-DD)",
+      "type": "text",
+      "rect": [
+        222.0,
+        194.90000000000003,
+        390.0,
+        216.90000000000003
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p08_review_status",
+      "page": 8,
+      "label": "Status",
+      "type": "choice",
+      "rect": [
+        402.0,
+        194.90000000000003,
+        570.0,
+        216.90000000000003
+      ],
+      "default": "not_started",
+      "options": [
+        "not_started",
+        "in_progress",
+        "blocked",
+        "complete"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p08_gate_status",
+      "page": 8,
+      "label": "Procedure status",
+      "type": "choice",
+      "rect": [
+        42.0,
+        148.90000000000003,
+        300.0,
+        170.90000000000003
+      ],
+      "default": "not_started",
+      "options": [
+        "not_started",
+        "in_progress",
+        "blocked",
+        "complete"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p08_gate_evidence",
+      "page": 8,
+      "label": "Reviewer / completion evidence reference",
+      "type": "text",
+      "rect": [
+        312.0,
+        148.90000000000003,
+        570.0,
+        170.90000000000003
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p09_product",
+      "page": 9,
+      "label": "Product / model / firmware revision",
+      "type": "text",
+      "rect": [
+        42.0,
+        478.1,
+        300.0,
+        500.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p09_owner",
+      "page": 9,
+      "label": "Signing / fleet owner",
+      "type": "text",
+      "rect": [
+        312.0,
+        478.1,
+        570.0,
+        500.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p09_signer",
+      "page": 9,
+      "label": "Signer algorithm and service",
+      "type": "text",
+      "rect": [
+        42.0,
+        427.1,
+        300.0,
+        454.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p09_verifier",
+      "page": 9,
+      "label": "Verifier / boot stage / trust root",
+      "type": "text",
+      "rect": [
+        312.0,
+        427.1,
+        570.0,
+        454.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p09_fixed",
+      "page": 9,
+      "label": "Fixed hardware or state-management constraints",
+      "type": "text",
+      "rect": [
+        42.0,
+        373.1,
+        570.0,
+        403.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p09_sequence",
+      "page": 9,
+      "label": "Verifier-first rollout and vendor-signed artifact references",
+      "type": "text",
+      "rect": [
+        42.0,
+        319.1,
+        570.0,
+        349.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p09_recovery",
+      "page": 9,
+      "label": "Recovery, rejection and rollback-protection evidence",
+      "type": "text",
+      "rect": [
+        42.0,
+        265.1,
+        570.0,
+        295.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p09_action",
+      "page": 9,
+      "label": "Replacement / update action ID and due date",
+      "type": "text",
+      "rect": [
+        42.0,
+        219.10000000000002,
+        570.0,
+        241.10000000000002
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p09_stage_tested",
+      "page": 9,
+      "label": "Staging passed",
+      "type": "checkbox",
+      "rect": [
+        42.0,
+        196.10000000000002,
+        53.0,
+        207.10000000000002
+      ],
+      "default": "/Off",
+      "options": [
+        "/Off",
+        "/Yes"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p09_recovery_tested",
+      "page": 9,
+      "label": "Recovery passed",
+      "type": "checkbox",
+      "rect": [
+        218.0,
+        196.10000000000002,
+        229.0,
+        207.10000000000002
+      ],
+      "default": "/Off",
+      "options": [
+        "/Off",
+        "/Yes"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p09_owner_accepted",
+      "page": 9,
+      "label": "Owner accepted",
+      "type": "checkbox",
+      "rect": [
+        394.0,
+        196.10000000000002,
+        405.0,
+        207.10000000000002
+      ],
+      "default": "/Off",
+      "options": [
+        "/Off",
+        "/Yes"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p09_gate_status",
+      "page": 9,
+      "label": "Procedure status",
+      "type": "choice",
+      "rect": [
+        42.0,
+        144.10000000000002,
+        300.0,
+        166.10000000000002
+      ],
+      "default": "not_started",
+      "options": [
+        "not_started",
+        "in_progress",
+        "blocked",
+        "complete"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p09_gate_evidence",
+      "page": 9,
+      "label": "Reviewer / completion evidence reference",
+      "type": "text",
+      "rect": [
+        312.0,
+        144.10000000000002,
+        570.0,
+        166.10000000000002
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p10_collection",
+      "page": 10,
+      "label": "Data collection / store / owner",
+      "type": "text",
+      "rect": [
+        42.0,
+        444.5000000000001,
+        300.0,
+        474.5000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p10_copies",
+      "page": 10,
+      "label": "Versions, backups and retained copies",
+      "type": "text",
+      "rect": [
+        312.0,
+        444.5000000000001,
+        570.0,
+        474.5000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p10_data_cipher",
+      "page": 10,
+      "label": "Data cipher / mode / key ID",
+      "type": "text",
+      "rect": [
+        42.0,
+        393.5000000000001,
+        300.0,
+        420.5000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p10_wrapping",
+      "page": 10,
+      "label": "Wrapping / KDF / key version",
+      "type": "text",
+      "rect": [
+        312.0,
+        393.5000000000001,
+        570.0,
+        420.5000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p10_mechanism",
+      "page": 10,
+      "label": "Selected mechanism",
+      "type": "choice",
+      "rect": [
+        42.0,
+        346.5000000000001,
+        300.0,
+        369.5000000000001
+      ],
+      "default": "undetermined",
+      "options": [
+        "undetermined",
+        "re_encrypt_data",
+        "rewrap_data_key",
+        "provider_migration",
+        "retain_and_mitigate"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p10_method_ref",
+      "page": 10,
+      "label": "Supported method / evidence reference",
+      "type": "text",
+      "rect": [
+        312.0,
+        346.5000000000001,
+        570.0,
+        369.5000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p10_recovery",
+      "page": 10,
+      "label": "Recovery test, old-key dependencies and retirement gate",
+      "type": "text",
+      "rect": [
+        42.0,
+        285.5000000000001,
+        570.0,
+        322.5000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p10_coverage",
+      "page": 10,
+      "label": "Migrated / pending copy counts and exception references",
+      "type": "text",
+      "rect": [
+        42.0,
+        231.5000000000001,
+        570.0,
+        261.5000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p10_gate_status",
+      "page": 10,
+      "label": "Procedure status",
+      "type": "choice",
+      "rect": [
+        42.0,
+        185.5000000000001,
+        300.0,
+        207.5000000000001
+      ],
+      "default": "not_started",
+      "options": [
+        "not_started",
+        "in_progress",
+        "blocked",
+        "complete"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p10_gate_evidence",
+      "page": 10,
+      "label": "Reviewer / completion evidence reference",
+      "type": "text",
+      "rect": [
+        312.0,
+        185.5000000000001,
+        570.0,
+        207.5000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p11_vendor",
+      "page": 11,
+      "label": "Vendor / product / version",
+      "type": "text",
+      "rect": [
+        42.0,
+        478.1,
+        300.0,
+        500.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p11_contact",
+      "page": 11,
+      "label": "Technical contact / response date",
+      "type": "text",
+      "rect": [
+        312.0,
+        478.1,
+        570.0,
+        500.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p11_bom",
+      "page": 11,
+      "label": "Cryptographic inventory / root-of-trust evidence",
+      "type": "text",
+      "rect": [
+        42.0,
+        424.1,
+        570.0,
+        454.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p11_availability",
+      "page": 11,
+      "label": "Availability",
+      "type": "choice",
+      "rect": [
+        42.0,
+        378.1,
+        300.0,
+        400.1
+      ],
+      "default": "unknown",
+      "options": [
+        "unknown",
+        "available",
+        "roadmap",
+        "unavailable"
+      ],
+      "schema_path": "assets[].vendor_status"
+    },
+    {
+      "name": "p11_release",
+      "page": 11,
+      "label": "Supported release / delivery date",
+      "type": "text",
+      "rect": [
+        312.0,
+        378.1,
+        570.0,
+        400.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p11_hardware",
+      "page": 11,
+      "label": "Hardware, memory, processing and replacement needs",
+      "type": "text",
+      "rect": [
+        42.0,
+        324.1,
+        570.0,
+        354.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p11_validation",
+      "page": 11,
+      "label": "Validation scope, module/version/mode and evidence",
+      "type": "text",
+      "rect": [
+        42.0,
+        270.1,
+        570.0,
+        300.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p11_decision",
+      "page": 11,
+      "label": "Support/licensing, decision, action owner and next review",
+      "type": "text",
+      "rect": [
+        42.0,
+        216.10000000000002,
+        570.0,
+        246.10000000000002
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p11_gate_status",
+      "page": 11,
+      "label": "Procedure status",
+      "type": "choice",
+      "rect": [
+        42.0,
+        170.10000000000002,
+        300.0,
+        192.10000000000002
+      ],
+      "default": "not_started",
+      "options": [
+        "not_started",
+        "in_progress",
+        "blocked",
+        "complete"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p11_gate_evidence",
+      "page": 11,
+      "label": "Reviewer / completion evidence reference",
+      "type": "text",
+      "rect": [
+        312.0,
+        170.10000000000002,
+        570.0,
+        192.10000000000002
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p12_asset",
+      "page": 12,
+      "label": "Asset / action IDs",
+      "type": "text",
+      "rect": [
+        42.0,
+        482.5000000000001,
+        300.0,
+        504.5000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p12_wave",
+      "page": 12,
+      "label": "Planning wave",
+      "type": "choice",
+      "rect": [
+        312.0,
+        482.5000000000001,
+        570.0,
+        504.5000000000001
+      ],
+      "default": "undetermined",
+      "options": [
+        "undetermined",
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p12_impact",
+      "page": 12,
+      "label": "Mission impact / exposure / dependency breadth",
+      "type": "text",
+      "rect": [
+        42.0,
+        431.5000000000001,
+        570.0,
+        458.5000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p12_confidentiality",
+      "page": 12,
+      "label": "Confidentiality years (optional)",
+      "type": "text",
+      "rect": [
+        42.0,
+        385.5000000000001,
+        210.0,
+        407.5000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p12_migration",
+      "page": 12,
+      "label": "Migration years (optional)",
+      "type": "text",
+      "rect": [
+        222.0,
+        385.5000000000001,
+        390.0,
+        407.5000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p12_horizon",
+      "page": 12,
+      "label": "Chosen horizon years (optional)",
+      "type": "text",
+      "rect": [
+        402.0,
+        385.5000000000001,
+        570.0,
+        407.5000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p12_assumptions",
+      "page": 12,
+      "label": "Scenario assumptions; blanks mean unknown, not zero",
+      "type": "text",
+      "rect": [
+        42.0,
+        334.5000000000001,
+        570.0,
+        361.5000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p12_rationale",
+      "page": 12,
+      "label": "Priority rationale, uncertainty and owner decision",
+      "type": "text",
+      "rect": [
+        42.0,
+        273.5000000000001,
+        570.0,
+        310.5000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p12_owner",
+      "page": 12,
+      "label": "Action owner",
+      "type": "text",
+      "rect": [
+        42.0,
+        227.5000000000001,
+        300.0,
+        249.5000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p12_due",
+      "page": 12,
+      "label": "Due date / review trigger",
+      "type": "text",
+      "rect": [
+        312.0,
+        227.5000000000001,
+        570.0,
+        249.5000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p12_gate_status",
+      "page": 12,
+      "label": "Procedure status",
+      "type": "choice",
+      "rect": [
+        42.0,
+        181.5000000000001,
+        300.0,
+        203.5000000000001
+      ],
+      "default": "not_started",
+      "options": [
+        "not_started",
+        "in_progress",
+        "blocked",
+        "complete"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p12_gate_evidence",
+      "page": 12,
+      "label": "Reviewer / completion evidence reference",
+      "type": "text",
+      "rect": [
+        312.0,
+        181.5000000000001,
+        570.0,
+        203.5000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p13_change_id",
+      "page": 13,
+      "label": "Change ID / linked asset IDs",
+      "type": "text",
+      "rect": [
+        42.0,
+        478.1,
+        300.0,
+        500.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p13_owner",
+      "page": 13,
+      "label": "Operator / change authority",
+      "type": "text",
+      "rect": [
+        312.0,
+        478.1,
+        570.0,
+        500.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p13_before_after",
+      "page": 13,
+      "label": "Before / target algorithms, versions and behavior",
+      "type": "text",
+      "rect": [
+        42.0,
+        419.1,
+        570.0,
+        454.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p13_sequence",
+      "page": 13,
+      "label": "Staging, canary, rollout sequence and dependencies",
+      "type": "text",
+      "rect": [
+        42.0,
+        360.1,
+        570.0,
+        395.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p13_window",
+      "page": 13,
+      "label": "Window and business impact",
+      "type": "text",
+      "rect": [
+        42.0,
+        309.1,
+        300.0,
+        336.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p13_evidence",
+      "page": 13,
+      "label": "Backup / keys / baseline evidence",
+      "type": "text",
+      "rect": [
+        312.0,
+        309.1,
+        570.0,
+        336.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p13_stop",
+      "page": 13,
+      "label": "Stop threshold, recovery action and escalation contact",
+      "type": "text",
+      "rect": [
+        42.0,
+        250.10000000000002,
+        570.0,
+        285.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p13_approval",
+      "page": 13,
+      "label": "Approval reference and time",
+      "type": "text",
+      "rect": [
+        42.0,
+        204.10000000000002,
+        300.0,
+        226.10000000000002
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p13_test_ref",
+      "page": 13,
+      "label": "Acceptance / rollback test reference",
+      "type": "text",
+      "rect": [
+        312.0,
+        204.10000000000002,
+        570.0,
+        226.10000000000002
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p13_gate_status",
+      "page": 13,
+      "label": "Procedure status",
+      "type": "choice",
+      "rect": [
+        42.0,
+        158.10000000000002,
+        300.0,
+        180.10000000000002
+      ],
+      "default": "not_started",
+      "options": [
+        "not_started",
+        "in_progress",
+        "blocked",
+        "complete"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p13_gate_evidence",
+      "page": 13,
+      "label": "Reviewer / completion evidence reference",
+      "type": "text",
+      "rect": [
+        312.0,
+        158.10000000000002,
+        570.0,
+        180.10000000000002
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p14_change",
+      "page": 14,
+      "label": "Change / asset ID",
+      "type": "text",
+      "rect": [
+        42.0,
+        495.30000000000007,
+        300.0,
+        517.3000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p14_tester",
+      "page": 14,
+      "label": "Tester / reviewer / date",
+      "type": "text",
+      "rect": [
+        312.0,
+        495.30000000000007,
+        570.0,
+        517.3000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p14_case_1",
+      "page": 14,
+      "label": "Test 1: scenario and expected behavior",
+      "type": "text",
+      "rect": [
+        42.0,
+        438.30000000000007,
+        300.0,
+        471.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p14_result_1",
+      "page": 14,
+      "label": "Actual result / evidence reference",
+      "type": "text",
+      "rect": [
+        312.0,
+        438.30000000000007,
+        570.0,
+        471.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p14_case_2",
+      "page": 14,
+      "label": "Test 2: scenario and expected behavior",
+      "type": "text",
+      "rect": [
+        42.0,
+        381.30000000000007,
+        300.0,
+        414.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p14_result_2",
+      "page": 14,
+      "label": "Actual result / evidence reference",
+      "type": "text",
+      "rect": [
+        312.0,
+        381.30000000000007,
+        570.0,
+        414.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p14_allow_test",
+      "page": 14,
+      "label": "Approved operation passed",
+      "type": "checkbox",
+      "rect": [
+        42.0,
+        358.30000000000007,
+        53.0,
+        369.30000000000007
+      ],
+      "default": "/Off",
+      "options": [
+        "/Off",
+        "/Yes"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p14_reject_test",
+      "page": 14,
+      "label": "Disallowed use rejected",
+      "type": "checkbox",
+      "rect": [
+        306.0,
+        358.30000000000007,
+        317.0,
+        369.30000000000007
+      ],
+      "default": "/Off",
+      "options": [
+        "/Off",
+        "/Yes"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p14_recover_test",
+      "page": 14,
+      "label": "Recovery / rollback passed",
+      "type": "checkbox",
+      "rect": [
+        42.0,
+        329.30000000000007,
+        53.0,
+        340.30000000000007
+      ],
+      "default": "/Off",
+      "options": [
+        "/Off",
+        "/Yes"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p14_compat_test",
+      "page": 14,
+      "label": "Required peers passed",
+      "type": "checkbox",
+      "rect": [
+        306.0,
+        329.30000000000007,
+        317.0,
+        340.30000000000007
+      ],
+      "default": "/Off",
+      "options": [
+        "/Off",
+        "/Yes"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p14_limitations",
+      "page": 14,
+      "label": "Untested cases, failures and compensating controls",
+      "type": "text",
+      "rect": [
+        42.0,
+        266.30000000000007,
+        570.0,
+        299.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p14_gate",
+      "page": 14,
+      "label": "Gate decision",
+      "type": "choice",
+      "rect": [
+        42.0,
+        220.30000000000007,
+        300.0,
+        242.30000000000007
+      ],
+      "default": "hold",
+      "options": [
+        "hold",
+        "proceed",
+        "rollback"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p14_acceptance",
+      "page": 14,
+      "label": "Reviewer acceptance / reference",
+      "type": "text",
+      "rect": [
+        312.0,
+        220.30000000000007,
+        570.0,
+        242.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p14_gate_status",
+      "page": 14,
+      "label": "Procedure status",
+      "type": "choice",
+      "rect": [
+        42.0,
+        174.30000000000007,
+        300.0,
+        196.30000000000007
+      ],
+      "default": "not_started",
+      "options": [
+        "not_started",
+        "in_progress",
+        "blocked",
+        "complete"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p14_gate_evidence",
+      "page": 14,
+      "label": "Reviewer / completion evidence reference",
+      "type": "text",
+      "rect": [
+        312.0,
+        174.30000000000007,
+        570.0,
+        196.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p15_asset",
+      "page": 15,
+      "label": "Residual asset IDs",
+      "type": "text",
+      "rect": [
+        42.0,
+        478.1,
+        300.0,
+        500.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p15_control_owner",
+      "page": 15,
+      "label": "Control / monitoring owner",
+      "type": "text",
+      "rect": [
+        312.0,
+        478.1,
+        570.0,
+        500.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p15_contain",
+      "page": 15,
+      "label": "Containment measure, approved scope and evidence",
+      "type": "text",
+      "rect": [
+        42.0,
+        421.1,
+        570.0,
+        454.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p15_sensor",
+      "page": 15,
+      "label": "Monitoring source / placement / health check",
+      "type": "text",
+      "rect": [
+        42.0,
+        364.1,
+        570.0,
+        397.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p15_gaps",
+      "page": 15,
+      "label": "Protocols visible, blind spots and unmonitored periods",
+      "type": "text",
+      "rect": [
+        42.0,
+        307.1,
+        570.0,
+        340.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p15_trigger",
+      "page": 15,
+      "label": "Detection trigger / triage / escalation",
+      "type": "text",
+      "rect": [
+        42.0,
+        253.10000000000002,
+        300.0,
+        283.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p15_cadence",
+      "page": 15,
+      "label": "Review cadence / next review",
+      "type": "text",
+      "rect": [
+        312.0,
+        253.10000000000002,
+        570.0,
+        283.1
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p15_validate",
+      "page": 15,
+      "label": "Detection test and post-change validation references",
+      "type": "text",
+      "rect": [
+        42.0,
+        199.10000000000002,
+        570.0,
+        229.10000000000002
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p15_gate_status",
+      "page": 15,
+      "label": "Procedure status",
+      "type": "choice",
+      "rect": [
+        42.0,
+        153.10000000000002,
+        300.0,
+        175.10000000000002
+      ],
+      "default": "not_started",
+      "options": [
+        "not_started",
+        "in_progress",
+        "blocked",
+        "complete"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p15_gate_evidence",
+      "page": 15,
+      "label": "Reviewer / completion evidence reference",
+      "type": "text",
+      "rect": [
+        312.0,
+        153.10000000000002,
+        570.0,
+        175.10000000000002
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p16_poam",
+      "page": 16,
+      "label": "POA&M / exception ID",
+      "type": "text",
+      "rect": [
+        42.0,
+        495.30000000000007,
+        300.0,
+        517.3000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p16_asset_ids",
+      "page": 16,
+      "label": "Affected asset / action IDs",
+      "type": "text",
+      "rect": [
+        312.0,
+        495.30000000000007,
+        570.0,
+        517.3000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p16_issue",
+      "page": 16,
+      "label": "Dependency, blocker and mission impact",
+      "type": "text",
+      "rect": [
+        42.0,
+        441.30000000000007,
+        570.0,
+        471.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p16_interim",
+      "page": 16,
+      "label": "Interim controls and residual exposure",
+      "type": "text",
+      "rect": [
+        42.0,
+        387.30000000000007,
+        570.0,
+        417.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p16_milestones",
+      "page": 16,
+      "label": "Milestones, owners, dates and completion evidence",
+      "type": "text",
+      "rect": [
+        42.0,
+        318.30000000000007,
+        570.0,
+        363.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p16_risk_owner",
+      "page": 16,
+      "label": "Risk decision authority",
+      "type": "text",
+      "rect": [
+        42.0,
+        272.30000000000007,
+        300.0,
+        294.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p16_expiry",
+      "page": 16,
+      "label": "Expiry / next review / trigger",
+      "type": "text",
+      "rect": [
+        312.0,
+        272.30000000000007,
+        570.0,
+        294.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p16_decision",
+      "page": 16,
+      "label": "Decision",
+      "type": "choice",
+      "rect": [
+        42.0,
+        226.30000000000007,
+        300.0,
+        248.30000000000007
+      ],
+      "default": "pending",
+      "options": [
+        "pending",
+        "mitigate",
+        "replace",
+        "accept_time_bounded",
+        "escalate"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p16_decision_ref",
+      "page": 16,
+      "label": "Decision / approval reference",
+      "type": "text",
+      "rect": [
+        312.0,
+        226.30000000000007,
+        570.0,
+        248.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p16_status",
+      "page": 16,
+      "label": "Current status / next measurable step",
+      "type": "text",
+      "rect": [
+        42.0,
+        175.30000000000007,
+        570.0,
+        202.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p16_gate_status",
+      "page": 16,
+      "label": "Procedure status",
+      "type": "choice",
+      "rect": [
+        42.0,
+        129.30000000000007,
+        300.0,
+        151.30000000000007
+      ],
+      "default": "not_started",
+      "options": [
+        "not_started",
+        "in_progress",
+        "blocked",
+        "complete"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p16_gate_evidence",
+      "page": 16,
+      "label": "Reviewer / completion evidence reference",
+      "type": "text",
+      "rect": [
+        312.0,
+        129.30000000000007,
+        570.0,
+        151.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p17_recipient",
+      "page": 17,
+      "label": "Recipient / accountable sponsor",
+      "type": "text",
+      "rect": [
+        42.0,
+        495.30000000000007,
+        300.0,
+        517.3000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p17_handover",
+      "page": 17,
+      "label": "Handover date / deliverable reference",
+      "type": "text",
+      "rect": [
+        312.0,
+        495.30000000000007,
+        570.0,
+        517.3000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p17_coverage",
+      "page": 17,
+      "label": "Accepted scope, coverage limits and exclusions",
+      "type": "text",
+      "rect": [
+        42.0,
+        438.30000000000007,
+        570.0,
+        471.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p17_remaining",
+      "page": 17,
+      "label": "Open actions, owners and next review",
+      "type": "text",
+      "rect": [
+        42.0,
+        381.30000000000007,
+        570.0,
+        414.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p17_retention",
+      "page": 17,
+      "label": "Evidence retained: location / access / expiry / owner",
+      "type": "text",
+      "rect": [
+        42.0,
+        327.30000000000007,
+        570.0,
+        357.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p17_disposal",
+      "page": 17,
+      "label": "Evidence returned/deleted; method, date and verification",
+      "type": "text",
+      "rect": [
+        42.0,
+        273.30000000000007,
+        570.0,
+        303.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p17_received",
+      "page": 17,
+      "label": "Deliverables received",
+      "type": "checkbox",
+      "rect": [
+        42.0,
+        250.30000000000007,
+        53.0,
+        261.30000000000007
+      ],
+      "default": "/Off",
+      "options": [
+        "/Off",
+        "/Yes"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p17_limits_ack",
+      "page": 17,
+      "label": "Limitations acknowledged",
+      "type": "checkbox",
+      "rect": [
+        218.0,
+        250.30000000000007,
+        229.0,
+        261.30000000000007
+      ],
+      "default": "/Off",
+      "options": [
+        "/Off",
+        "/Yes"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p17_access_revoked",
+      "page": 17,
+      "label": "Temporary access closed",
+      "type": "checkbox",
+      "rect": [
+        394.0,
+        250.30000000000007,
+        405.0,
+        261.30000000000007
+      ],
+      "default": "/Off",
+      "options": [
+        "/Off",
+        "/Yes"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p17_acceptance",
+      "page": 17,
+      "label": "Typed acceptance name / role and record reference",
+      "type": "text",
+      "rect": [
+        42.0,
+        198.30000000000007,
+        570.0,
+        220.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p17_gate_status",
+      "page": 17,
+      "label": "Procedure status",
+      "type": "choice",
+      "rect": [
+        42.0,
+        152.30000000000007,
+        300.0,
+        174.30000000000007
+      ],
+      "default": "not_started",
+      "options": [
+        "not_started",
+        "in_progress",
+        "blocked",
+        "complete"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p17_gate_evidence",
+      "page": 17,
+      "label": "Reviewer / completion evidence reference",
+      "type": "text",
+      "rect": [
+        312.0,
+        152.30000000000007,
+        570.0,
+        174.30000000000007
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p18_id_1",
+      "page": 18,
+      "label": "Action ID / asset IDs",
+      "type": "text",
+      "rect": [
+        42.0,
+        575.6,
+        300.0,
+        596.6
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": "actions[].id"
+    },
+    {
+      "name": "p18_owner_1",
+      "page": 18,
+      "label": "Owner / due date",
+      "type": "text",
+      "rect": [
+        312.0,
+        575.6,
+        570.0,
+        596.6
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": "actions[].owner"
+    },
+    {
+      "name": "p18_title_1",
+      "page": 18,
+      "label": "Task, target behavior and completion criteria",
+      "type": "text",
+      "rect": [
+        42.0,
+        520.6,
+        570.0,
+        553.6
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": "actions[].title"
+    },
+    {
+      "name": "p18_evidence_1",
+      "page": 18,
+      "label": "Evidence / retest / exception references",
+      "type": "text",
+      "rect": [
+        42.0,
+        468.6,
+        570.0,
+        498.6
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": "actions[].evidence_ref"
+    },
+    {
+      "name": "p18_status_1",
+      "page": 18,
+      "label": "Status",
+      "type": "choice",
+      "rect": [
+        42.0,
+        425.6,
+        300.0,
+        446.6
+      ],
+      "default": "open",
+      "options": [
+        "open",
+        "in_progress",
+        "blocked",
+        "done"
+      ],
+      "schema_path": "actions[].status"
+    },
+    {
+      "name": "p18_checked_1",
+      "page": 18,
+      "label": "Reviewer / date / next step",
+      "type": "text",
+      "rect": [
+        312.0,
+        425.6,
+        570.0,
+        446.6
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p18_id_2",
+      "page": 18,
+      "label": "Action ID / asset IDs",
+      "type": "text",
+      "rect": [
+        42.0,
+        359.6,
+        300.0,
+        380.6
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": "actions[].id"
+    },
+    {
+      "name": "p18_owner_2",
+      "page": 18,
+      "label": "Owner / due date",
+      "type": "text",
+      "rect": [
+        312.0,
+        359.6,
+        570.0,
+        380.6
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": "actions[].owner"
+    },
+    {
+      "name": "p18_title_2",
+      "page": 18,
+      "label": "Task, target behavior and completion criteria",
+      "type": "text",
+      "rect": [
+        42.0,
+        304.6,
+        570.0,
+        337.6
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": "actions[].title"
+    },
+    {
+      "name": "p18_evidence_2",
+      "page": 18,
+      "label": "Evidence / retest / exception references",
+      "type": "text",
+      "rect": [
+        42.0,
+        252.60000000000002,
+        570.0,
+        282.6
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": "actions[].evidence_ref"
+    },
+    {
+      "name": "p18_status_2",
+      "page": 18,
+      "label": "Status",
+      "type": "choice",
+      "rect": [
+        42.0,
+        209.60000000000002,
+        300.0,
+        230.60000000000002
+      ],
+      "default": "open",
+      "options": [
+        "open",
+        "in_progress",
+        "blocked",
+        "done"
+      ],
+      "schema_path": "actions[].status"
+    },
+    {
+      "name": "p18_checked_2",
+      "page": 18,
+      "label": "Reviewer / date / next step",
+      "type": "text",
+      "rect": [
+        312.0,
+        209.60000000000002,
+        570.0,
+        230.60000000000002
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p19_version",
+      "page": 19,
+      "label": "Tool / policy version used",
+      "type": "text",
+      "rect": [
+        42.0,
+        331.8000000000001,
+        300.0,
+        353.8000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p19_input",
+      "page": 19,
+      "label": "Input register / approved scan root",
+      "type": "text",
+      "rect": [
+        312.0,
+        331.8000000000001,
+        570.0,
+        353.8000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p19_limits",
+      "page": 19,
+      "label": "Collector limits, skipped items and review findings",
+      "type": "text",
+      "rect": [
+        42.0,
+        274.8000000000001,
+        570.0,
+        307.8000000000001
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p19_exports",
+      "page": 19,
+      "label": "Export paths, report references and reviewer",
+      "type": "text",
+      "rect": [
+        42.0,
+        223.80000000000013,
+        570.0,
+        250.80000000000013
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p19_gate_status",
+      "page": 19,
+      "label": "Procedure status",
+      "type": "choice",
+      "rect": [
+        42.0,
+        177.80000000000013,
+        300.0,
+        199.80000000000013
+      ],
+      "default": "not_started",
+      "options": [
+        "not_started",
+        "in_progress",
+        "blocked",
+        "complete"
+      ],
+      "schema_path": null
+    },
+    {
+      "name": "p19_gate_evidence",
+      "page": 19,
+      "label": "Reviewer / completion evidence reference",
+      "type": "text",
+      "rect": [
+        312.0,
+        177.80000000000013,
+        570.0,
+        199.80000000000013
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p20_source_reviewer",
+      "page": 20,
+      "label": "Next source reviewer",
+      "type": "text",
+      "rect": [
+        42.0,
+        276.5000000000002,
+        300.0,
+        298.5000000000002
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p20_next_review",
+      "page": 20,
+      "label": "Next review date / policy version",
+      "type": "text",
+      "rect": [
+        312.0,
+        276.5000000000002,
+        570.0,
+        298.5000000000002
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    },
+    {
+      "name": "p20_updates",
+      "page": 20,
+      "label": "Changed sources, interpretation and action references",
+      "type": "text",
+      "rect": [
+        42.0,
+        222.50000000000023,
+        570.0,
+        252.50000000000023
+      ],
+      "default": "",
+      "options": [],
+      "schema_path": null
+    }
+  ]
+}

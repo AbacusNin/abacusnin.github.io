@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0",
+  "policy_version": "2026-12-03.1",
+  "notice": "Triage priorities are investigation and planning recommendations, not certifications or predictions of quantum capability.",
+  "engagement_id": "example-engagement",
+  "metrics": {
+    "assets": 8,
+    "evidence_gaps": 1,
+    "first_wave": 5,
+    "verified_migrations_recorded": 0,
+    "coverage_assessed": 0,
+    "coverage_total": 6
+  },
+  "results": [
+    {
+      "asset_id": "vpn",
+      "category": "quantum_migration",
+      "label": "Quantum migration dependency",
+      "priority": "P1",
+      "reasons": [
+        "Classical public-key cryptography creates a quantum migration dependency; this does not establish a practical break today.",
+        "The user-supplied confidentiality and migration periods meet or exceed the scenario horizon; this is planning arithmetic, not a quantum-arrival prediction.",
+        "First-wave planning: the supplied confidentiality scenario leaves insufficient migration margin."
+      ],
+      "next_action": "Map the dependency and its lifetime, obtain vendor evidence, and plan protocol or signature migration.",
+      "horizon_flag": true,
+      "evidence_warning": "Configuration is evidence of settings, not proof of negotiated behavior or migration of historical data."
+    },
+    {
+      "asset_id": "boot-root",
+      "category": "quantum_migration",
+      "label": "Quantum migration dependency",
+      "priority": "P1",
+      "reasons": [
+        "Classical public-key cryptography creates a quantum migration dependency; this does not establish a practical break today.",
+        "First-wave planning: a hardware-bound dependency may require a long replacement lead time."
+      ],
+      "next_action": "Map the dependency and its lifetime, obtain vendor evidence, and plan protocol or signature migration.",
+      "horizon_flag": null,
+      "evidence_warning": "A supplier or operator declaration requires supporting technical evidence."
+    },
+    {
+      "asset_id": "backup",
+      "category": "symmetric_review",
+      "label": "Symmetric dependency review",
+      "priority": "P3",
+      "reasons": [
+        "Review the mode, key protection, key establishment, and retained copies; a symmetric algorithm name is not an end-to-end PQC assessment.",
+        "Continue evidence and implementation review; this priority is not a security approval."
+      ],
+      "next_action": "Check mode, parameters, key protection, key establishment, implementation, and retained copies.",
+      "horizon_flag": null,
+      "evidence_warning": "Configuration is evidence of settings, not proof of negotiated behavior or migration of historical data."
+    },
+    {
+      "asset_id": "wrapper",
+      "category": "quantum_migration",
+      "label": "Quantum migration dependency",
+      "priority": "P1",
+      "reasons": [
+        "Classical public-key cryptography creates a quantum migration dependency; this does not establish a practical break today.",
+        "The user-supplied confidentiality and migration periods meet or exceed the scenario horizon; this is planning arithmetic, not a quantum-arrival prediction.",
+        "First-wave planning: the supplied confidentiality scenario leaves insufficient migration margin."
+      ],
+      "next_action": "Map the dependency and its lifetime, obtain vendor evidence, and plan protocol or signature migration.",
+      "horizon_flag": true,
+      "evidence_warning": "A supplier or operator declaration requires supporting technical evidence."
+    },
+    {
+      "asset_id": "legacy",
+      "category": "legacy_review",
+      "label": "Legacy cryptography review",
+      "priority": "P1",
+      "reasons": [
+        "A legacy encryption algorithm is recorded; confirm its actual use and applicable transition policy.",
+        "First-wave investigation: a legacy dependency is exposed or supports a high-criticality asset."
+      ],
+      "next_action": "Confirm deployed use, identify protected data and dependencies, then plan a supported replacement.",
+      "horizon_flag": null,
+      "evidence_warning": "An observation applies only to the recorded object, time, and test conditions; it does not prove estate-wide deployment."
+    },
+    {
+      "asset_id": "candidate",
+      "category": "pqc_candidate",
+      "label": "PQC candidate - verify implementation",
+      "priority": "P3",
+      "reasons": [
+        "A KEM establishes key material; verify its protocol integration, parameter set, and actual deployment.",
+        "Hybrid key establishment does not by itself migrate authentication signatures or establish CNSA compliance.",
+        "Continue evidence and implementation review; this priority is not a security approval."
+      ],
+      "next_action": "Verify the exact parameters, product version, negotiated behavior, validation status, and deployment profile.",
+      "horizon_flag": null,
+      "evidence_warning": "An observation applies only to the recorded object, time, and test conditions; it does not prove estate-wide deployment."
+    },
+    {
+      "asset_id": "unknown",
+      "category": "unknown",
+      "label": "Evidence gap",
+      "priority": "P1",
+      "reasons": [
+        "The algorithm is missing or unrecognized; preserve the uncertainty and collect evidence.",
+        "A traceable evidence reference and a usable evidence classification are required.",
+        "First-wave investigation: cryptographic evidence is missing for a high-criticality asset."
+      ],
+      "next_action": "Collect traceable evidence and identify the actual algorithm and purpose; retain this as an open gap.",
+      "horizon_flag": null,
+      "evidence_warning": "No usable evidence classification is recorded."
+    },
+    {
+      "asset_id": "signing",
+      "category": "pqc_candidate",
+      "label": "PQC candidate - verify implementation",
+      "priority": "P3",
+      "reasons": [
+        "A PQC signature candidate requires product, parameter, trust-chain, and implementation evidence.",
+        "Continue evidence and implementation review; this priority is not a security approval."
+      ],
+      "next_action": "Verify the exact parameters, product version, negotiated behavior, validation status, and deployment profile.",
+      "horizon_flag": null,
+      "evidence_warning": "A supplier or operator declaration requires supporting technical evidence."
+    }
+  ]
+}

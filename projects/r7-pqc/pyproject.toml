@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "r7-pqc"
+version = "0.1.0"
+description = "Evidence-led local cryptographic discovery and PQC migration triage"
+readme = "docs/CLI.md"
+requires-python = ">=3.10"
+authors = [{name = "Chadwick Powell"}]
+license = "MIT"
+license-files = ["LICENSE"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: System Administrators",
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://abacusnin.github.io/grc/r7-pqc/"
+Repository = "https://github.com/AbacusNin/abacusnin.github.io/tree/main/projects/r7-pqc"
+Issues = "https://github.com/AbacusNin/abacusnin.github.io/issues"
+
+[project.optional-dependencies]
+certificates = ["cryptography>=42"]
+
+[project.scripts]
+r7-pqc = "r7_pqc.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+r7_pqc = ["data/*.json"]
